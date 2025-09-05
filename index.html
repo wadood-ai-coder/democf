@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Get in Touch</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Admin access button (top right) -->
+    <div class="admin-access">
+        <button id="adminBtn" class="admin-btn">
+            <i class="fas fa-lock"></i> Admin Access
+        </button>
+    </div>
+
+    <!-- Main content -->
+    <div class="container">
+        <div class="form-container">
+            <div class="form-header">
+                <h1>Get in Touch</h1>
+                <p>We'd love to hear from you! Send us a message and we'll respond as soon as possible.</p>
+            </div>
+            
+            <form id="contactForm" class="contact-form">
+                <div class="input-group">
+                    <input type="text" id="name" required>
+                    <label for="name"><i class="fas fa-user"></i> Your Name</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="email" id="email" required>
+                    <label for="email"><i class="fas fa-envelope"></i> Your Email</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="tel" id="phone">
+                    <label for="phone"><i class="fas fa-phone"></i> Phone Number (Optional)</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="input-group">
+                    <textarea id="message" rows="5" required></textarea>
+                    <label for="message"><i class="fas fa-comment"></i> Your Message</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Send Message</span>
+                    <div class="btn-loader">
+                        <div class="loader"></div>
+                    </div>
+                </button>
+            </form>
+            
+            <div id="formMessage" class="message"></div>
+        </div>
+        
+        <div class="illustration">
+            <div class="floating-icon" style="--delay: 0s;">
+                <i class="fas fa-comments"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 1s;">
+                <i class="fas fa-envelope-open-text"></i>
+            </div>
+            <div class="floating-icon" style="--delay: 2s;">
+                <i class="fas fa-headset"></i>
+            </div>
+        </div>
+    </div>
+
+    <!-- Admin Login Modal -->
+    <div id="adminModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Admin Login</h2>
+                <span class="close">&times;</span>
+            </div>
+            <form id="adminLoginForm">
+                <div class="input-group">
+                    <input type="email" id="adminEmail" required>
+                    <label for="adminEmail"><i class="fas fa-user-shield"></i> Admin Email</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <div class="input-group">
+                    <input type="password" id="adminPassword" required>
+                    <label for="adminPassword"><i class="fas fa-key"></i> Password</label>
+                    <div class="underline"></div>
+                </div>
+                
+                <button type="submit" class="submit-btn">
+                    <span class="btn-text">Login to Dashboard</span>
+                    <div class="btn-loader">
+                        <div class="loader"></div>
+                    </div>
+                </button>
+            </form>
+            <div id="adminMessage" class="message"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
